@@ -1,0 +1,26 @@
+# Core Dependencies
+gradio>=4.0.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Image Processing
+rembg>=2.0.0
+onnxruntime>=1.16.0
+
+# Optional: AI Generation (for GPU-enabled Spaces)
+# Uncomment for full AI functionality
+# diffusers>=0.24.0
+# transformers>=4.35.0
+# torch>=2.0.0
+# accelerate>=0.24.0
+
+# Optional: Face Detection
+# mediapipe>=0.10.0
+# opencv-python>=4.8.0
+
+# Utilities
+pyyaml>=6.0
+requests>=2.31.0
+
+# Testing
+pytest>=7.4.0
